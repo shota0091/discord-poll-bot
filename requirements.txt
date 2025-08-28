@@ -1,0 +1,4 @@
+discord.py==2.4.0
+pymysql>=1.1.0
+# Python 3.13 のみ必要
+audioop-lts
